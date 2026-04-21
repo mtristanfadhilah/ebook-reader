@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="color_primary">#6B4EFF</color>
+    <color name="color_primary_dark">#4A30CC</color>
+    <color name="color_secondary">#FF6B9D</color>
+    <color name="color_accent">#FFB347</color>
+
+    <!-- Genre Colors -->
+    <color name="color_adventure">#1A3A5C</color>
+    <color name="color_romance">#8B2252</color>
+    <color name="color_mystery">#2C1654</color>
+    <color name="color_scifi">#0A1628</color>
+    <color name="color_inspiration">#1B4D1E</color>
+
+    <!-- UI Colors -->
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_dark">#1C1C2E</color>
+    <color name="color_background">#F5F5FA</color>
+    <color name="color_background_dark">#0F0F1A</color>
+    <color name="color_on_surface">#1C1C2E</color>
+    <color name="color_on_surface_dark">#E8E8FF</color>
+
+    <!-- Reader Colors -->
+    <color name="reader_bg_light">#FFF8F0</color>
+    <color name="reader_bg_dark">#1A1510</color>
+    <color name="reader_text_light">#2C2416</color>
+    <color name="reader_text_dark">#E8DCC8</color>
+
+    <!-- Sound Active -->
+    <color name="sound_active_bg">#EDE9FF</color>
+    <color name="sound_active_bg_dark">#2D2550</color>
+
+    <!-- Standard -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

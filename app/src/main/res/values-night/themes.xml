@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EBookReader" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        
+        <!-- UI Colors -->
+        <item name="android:windowBackground">@color/color_background_dark</item>
+        <item name="colorSurface">@color/color_surface_dark</item>
+        <item name="colorOnSurface">@color/color_on_surface_dark</item>
+        
+        <!-- Custom attributes mappings for layouts using ?attr/ -->
+        <item name="colorBackground">@color/color_background_dark</item>
+        <item name="colorOnBackground">@color/color_on_surface_dark</item>
+    </style>
+</resources>

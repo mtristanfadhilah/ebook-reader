@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.app.ebookreader.ui.library.HomeFragment"
+        android:label="Beranda" />
+
+    <fragment
+        android:id="@+id/libraryFragment"
+        android:name="com.app.ebookreader.ui.library.LibraryFragment"
+        android:label="Perpustakaan" />
+
+    <fragment
+        android:id="@+id/soundsFragment"
+        android:name="com.app.ebookreader.ui.sounds.SoundsFragment"
+        android:label="Suara" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.app.ebookreader.ui.settings.SettingsFragment"
+        android:label="Pengaturan" />
+
+</navigation>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EBook Reader</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_library">Perpustakaan</string>
+    <string name="nav_sounds">Suara</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="continue_reading">Lanjutkan Membaca</string>
+    <string name="no_books_found">Tidak ada buku ditemukan</string>
+    <string name="chapter">Bab</string>
+    <string name="page">Halaman</string>
+    <string name="of">dari</string>
+    <string name="ambient_sound">Suara Ambien</string>
+    <string name="volume">Volume</string>
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="text_size">Ukuran Teks</string>
+    <string name="notifications">Notifikasi</string>
+</resources>
