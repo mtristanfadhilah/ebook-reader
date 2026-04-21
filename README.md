@@ -59,8 +59,3 @@ com.app.ebookreader/
 4. Push ke branch (`git push origin fitur-keren`).
 5. Buat Pull Request.
 
-## 📄 Lisensi
-
-Distribusi di bawah Lisensi MIT. Lihat `LICENSE` untuk informasi lebih lanjut.
-
----
